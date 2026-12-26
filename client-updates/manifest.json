@@ -1,51 +1,55 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.5.0",
-  "size": 4675944,
-  "sha256": "7098832f362ab298f2dd08e782c4629aec0185619409334fae40c4e784d967f4",
+  "version": "2.6.0",
+  "size": 4833228,
+  "sha256": "99f85c7ce2c18a487c46340e787cf48e5715ef51696bb031b437a3720712330f",
   "notes": [
-    "Away Client is now THORN Client",
-    "New original thorn emblem and rebranded launcher and in-game menu",
-    "All 27 modules, profiles and settings retained",
-    "Optional new desktop installer updates Windows shortcut and app icon"
+    "White Rose Cosmetics integrated into THORN Core",
+    "Cosmetics Shop and Locker with free test points",
+    "Opt-in online T badge and equipped cosmetics",
+    "Previous standalone cosmetics safely archived on compatible profiles"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "7c303c50fcd6fae9147df4626361eaffb3ab161fc401ea4659adfc475aaba232"
+      "sha256": "a07c52dfbcd88b7931fb4ef1be621def00934901a7d467f373211ece05484445"
     },
     {
       "size": 524288,
-      "sha256": "3f374427141de11e8f70e6db79bf6f7c863abd23a966457e1b653751f066de7e"
+      "sha256": "c90e97d0377b2e43f97c9bf398e4e0a71e410e7d29762910a86d74a19cabaa11"
     },
     {
       "size": 524288,
-      "sha256": "1fc325b9bf0bf767653ec3cc57dcc2f6f458f2a994d20fcc763e90cb58205361"
+      "sha256": "49e14f30a81cac9dd4cd96ce40c0b47b02f15669c7df938e1393a70a9d511990"
     },
     {
       "size": 524288,
-      "sha256": "713409f67abdd3f513f06baa554102889f0a20e5592ff96bde29f35afef9e820"
+      "sha256": "63a9b16070ade9df68f4872827f8418b1ff9267a105eaab98ef766d32eaea55a"
     },
     {
       "size": 524288,
-      "sha256": "16e045ba2b0934639480f665561e6c9286b6a6e08df96415ac9801ea39e1b300"
+      "sha256": "e9219f13f4280b7a4baf9ddfd2e873f6cb1436f757c9334c033b563248a9d673"
     },
     {
       "size": 524288,
-      "sha256": "6acfdcba9a7bd58d79bf471a3fdf4ae4cd9aa459da3a41c551f1fdee44e23020"
+      "sha256": "fc733ff7ff56226d66680fed953761b00f2fa81c674a851b641bf2ccb5ef9c38"
     },
     {
       "size": 524288,
-      "sha256": "0fbf97a274ecba3d9bfd502500887959d387a4635ef6c4b7ff0bbff1655c1531"
+      "sha256": "02dc38470ce9a7841339b17d4b7b935f03ffd7a79302b675ff42f518d33f0b4e"
     },
     {
       "size": 524288,
-      "sha256": "b3e4eafd926eda907f152743cbdfb52924bb4d41cf108901baf952807878f1d6"
+      "sha256": "e926e4f448c7bd30c40013fd6fb76f33d5f1d31b5b1e4891c31c55b17bc9bc2d"
     },
     {
-      "size": 481640,
-      "sha256": "897c5fe3ac4c98fbaf2c7a06414b7b65bb3ed92dee584397d60ed294c0ec9d44"
+      "size": 524288,
+      "sha256": "0380bb1743e4519b86ba42c3962f9206e16cb78eea93388a85364989b58b50c8"
+    },
+    {
+      "size": 114636,
+      "sha256": "8e04d71745f83c6900ee04e8d3bb67e1445f13ff8aa2306e99b4c6ade06e30a9"
     }
   ]
 }
