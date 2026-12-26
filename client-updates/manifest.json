@@ -1,55 +1,55 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.6.0",
-  "size": 4833228,
-  "sha256": "99f85c7ce2c18a487c46340e787cf48e5715ef51696bb031b437a3720712330f",
+  "version": "2.6.1",
+  "size": 4835532,
+  "sha256": "83adddf4978ecf3574ebdc354a443b02eccf662ecfbc01deae834bcbb453eda2",
   "notes": [
-    "White Rose Cosmetics integrated into THORN Core",
-    "Cosmetics Shop and Locker with free test points",
-    "Opt-in online T badge and equipped cosmetics",
-    "Previous standalone cosmetics safely archived on compatible profiles"
+    "Removed the Freelook HUD indicator",
+    "New opt-in Nametag module for your own third-person name",
+    "White THORN T on your own nametag when connected",
+    "Existing cosmetics, modules and profiles retained"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "a07c52dfbcd88b7931fb4ef1be621def00934901a7d467f373211ece05484445"
+      "sha256": "c97622f75485dc3fc7e0296210e62961aaa00d8869f508f8085256cc2a78ad17"
     },
     {
       "size": 524288,
-      "sha256": "c90e97d0377b2e43f97c9bf398e4e0a71e410e7d29762910a86d74a19cabaa11"
+      "sha256": "57c15885989f9164aa4f303b3c0c445ca500f51705ed428a70ca95d3a87526f3"
     },
     {
       "size": 524288,
-      "sha256": "49e14f30a81cac9dd4cd96ce40c0b47b02f15669c7df938e1393a70a9d511990"
+      "sha256": "f06e783e12567f00daa3d641117188f195e3ec9dd1b3f3a4cde50dc6e69732c3"
     },
     {
       "size": 524288,
-      "sha256": "63a9b16070ade9df68f4872827f8418b1ff9267a105eaab98ef766d32eaea55a"
+      "sha256": "d7c44e948967067ec0373209128cdad2563e8fc9efddd4491014de0e3e93b168"
     },
     {
       "size": 524288,
-      "sha256": "e9219f13f4280b7a4baf9ddfd2e873f6cb1436f757c9334c033b563248a9d673"
+      "sha256": "ae70d40c7c6a9f9e47c7307b73b348d6e1889f14b1e45de1f56d7d0867fc1e19"
     },
     {
       "size": 524288,
-      "sha256": "fc733ff7ff56226d66680fed953761b00f2fa81c674a851b641bf2ccb5ef9c38"
+      "sha256": "4d0ea2cc39e79f922f5472db0073261299540a41b686623cbcca2541f929c72f"
     },
     {
       "size": 524288,
-      "sha256": "02dc38470ce9a7841339b17d4b7b935f03ffd7a79302b675ff42f518d33f0b4e"
+      "sha256": "7ffc8767e870c47a01bea2803626f719cb52a29792c859c21648817b0fc6b7a2"
     },
     {
       "size": 524288,
-      "sha256": "e926e4f448c7bd30c40013fd6fb76f33d5f1d31b5b1e4891c31c55b17bc9bc2d"
+      "sha256": "ae0e4aa41db90980acadc0d88a675d0801bd6dadcb6043cbf4515646403a8f14"
     },
     {
       "size": 524288,
-      "sha256": "0380bb1743e4519b86ba42c3962f9206e16cb78eea93388a85364989b58b50c8"
+      "sha256": "4fd1a95bd02c8b9b9b2ba8e43b21aaa868bf2ff185095d35702f8dc24984070a"
     },
     {
-      "size": 114636,
-      "sha256": "8e04d71745f83c6900ee04e8d3bb67e1445f13ff8aa2306e99b4c6ade06e30a9"
+      "size": 116940,
+      "sha256": "c56f9eb9a44c227c0f45b70a338c534bd8fa034e887c6d9b0918e29088ebf22f"
     }
   ]
 }
