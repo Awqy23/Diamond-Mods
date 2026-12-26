@@ -1,50 +1,51 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.3.0",
-  "size": 4647624,
-  "sha256": "6f021ef69958f10d5a557cfc678200b48080ab65eb986c642c279e205871ee73",
+  "version": "2.3.1",
+  "size": 4651224,
+  "sha256": "e2f440d32c722b5cf52630abc157296093939edd6a367a96768be7c14a5d9d05",
   "notes": [
-    "Fully English launcher",
-    "Built-in Away Core and Modrinth mod manager",
-    "Verified in-client update downloads with rollback backups"
+    "Fixed color grading on focus changes; original framebuffer preserved",
+    "All in-game modules off until manually enabled",
+    "White Rose home menu and two-column module cards",
+    "Automatic safe upgrade of existing Away Core installations"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "2dfd0fcee7bcbd7f54697b35589ffa61418ddc5a5962742a6aee76cde42fcf51"
+      "sha256": "2996f828be6891cdcae51f1b3574e3bdbe0cf1a7d9374d0cca50525d09d9602c"
     },
     {
       "size": 524288,
-      "sha256": "c087f8279c3e8eafda1a5535b3656c89c2cce98199efb4cbc362f9f598f5c1be"
+      "sha256": "27704fe3ad51b898369f0979049e319d5d32b186a1958028e6c2cf6db62c587d"
     },
     {
       "size": 524288,
-      "sha256": "8ece015af872ff99e1cbf2512476a316dfbbb86d7d7d2d80cbfbd2fc6418a55c"
+      "sha256": "141ad622df8e2d6e9d9fbed4cf152bc008d2ce7b9a15bad54ad5b862b14dabb3"
     },
     {
       "size": 524288,
-      "sha256": "24151a19b076bdb2b058ada72ec4cc2d47a9b5f45be878fdf04d93e2dee7cfb4"
+      "sha256": "a806116aedf625507509c8fd54f471c435367804c5e1d233f9bebc2dcc230e37"
     },
     {
       "size": 524288,
-      "sha256": "30ecc60c84c2fd72573c72b359ef070e9ef256f3f870985087d584afabd0db04"
+      "sha256": "123f434fbe8e0041ef0294311cf54bc925e0610378cb95de61fbdf022ef15f2b"
     },
     {
       "size": 524288,
-      "sha256": "76097c399d2aeab9a2bdfa340a867dba84154d377dd9b6ff6cfb47bbff93bd1c"
+      "sha256": "268e1eba330079847804038d7a25dfac45664a5b3e938a1976b5127cf215c0cf"
     },
     {
       "size": 524288,
-      "sha256": "5ddecb9c31cb2bbf87b85ca465dcebb162a37772e7ec8629d2042abe3b1ba398"
+      "sha256": "5c23e82d7665a8e2274ca265a6a1fd0f15468fbf03f99d5c88591bd74392a6c8"
     },
     {
       "size": 524288,
-      "sha256": "d8d768e6976d8e72d5fdb239ac7ae1125721816719c60da25aea05631e90950d"
+      "sha256": "bbb0986150bab1f3978d0730cd61b2edf448bddd0f34ca33e4bfa91b639d76a2"
     },
     {
-      "size": 453320,
-      "sha256": "bc76b699191ad4b5ea2bd362b412042847b22b088b69a0bec59c6d9f52ba244e"
+      "size": 456920,
+      "sha256": "c1711b084cf9ceb0df0f1daf3217e6abc44eca6bceaa2d73e1a0161b36327f24"
     }
   ]
 }
