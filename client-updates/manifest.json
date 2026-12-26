@@ -1,55 +1,55 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.6.1",
-  "size": 4835532,
-  "sha256": "83adddf4978ecf3574ebdc354a443b02eccf662ecfbc01deae834bcbb453eda2",
+  "version": "2.7.0",
+  "size": 4894236,
+  "sha256": "23a1d4cbcdf5d50be61f8a75a5a20700010dda1011f8a781f2892b158c2fec32",
   "notes": [
-    "Removed the Freelook HUD indicator",
-    "New opt-in Nametag module for your own third-person name",
-    "White THORN T on your own nametag when connected",
-    "Existing cosmetics, modules and profiles retained"
+    "THORN Studio: draw custom crosshairs with color, opacity, mirror, undo and presets",
+    "Drag-and-drop HUD Studio with snapping and layout presets",
+    "40 opt-in modules and redesigned glass menus, cosmetics and launcher dashboard",
+    "Improved keybind and settings safety; existing profiles and cosmetics retained"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "c97622f75485dc3fc7e0296210e62961aaa00d8869f508f8085256cc2a78ad17"
+      "sha256": "607a3891f9460535d10fbd07d9a7ff41237f1593f432c3c7f33948649802b25f"
     },
     {
       "size": 524288,
-      "sha256": "57c15885989f9164aa4f303b3c0c445ca500f51705ed428a70ca95d3a87526f3"
+      "sha256": "df42678032f4ed165e1a05a77b07f858235f33690c637268c365d6e75c6d587d"
     },
     {
       "size": 524288,
-      "sha256": "f06e783e12567f00daa3d641117188f195e3ec9dd1b3f3a4cde50dc6e69732c3"
+      "sha256": "b10fd6949b0bacdb89f9587a5b7fa536736de594a7cd466bde54fac92adce08b"
     },
     {
       "size": 524288,
-      "sha256": "d7c44e948967067ec0373209128cdad2563e8fc9efddd4491014de0e3e93b168"
+      "sha256": "1f35ab30639a3fa428a551815ff6e648a4c1ead77663773d926ed1eab6a5a1cf"
     },
     {
       "size": 524288,
-      "sha256": "ae70d40c7c6a9f9e47c7307b73b348d6e1889f14b1e45de1f56d7d0867fc1e19"
+      "sha256": "b06d2e07fe63dcc09033f2a1585d5cbd9d424897d74dfd14019d74f71b3000a1"
     },
     {
       "size": 524288,
-      "sha256": "4d0ea2cc39e79f922f5472db0073261299540a41b686623cbcca2541f929c72f"
+      "sha256": "703bd70221216200ebc19953a35dc294e31b9042f0d40240cec00ea9fc21b295"
     },
     {
       "size": 524288,
-      "sha256": "7ffc8767e870c47a01bea2803626f719cb52a29792c859c21648817b0fc6b7a2"
+      "sha256": "47a4edecfeef73d49d902f20f87a069739bb0a2216dafdd79078b41b989ea5d8"
     },
     {
       "size": 524288,
-      "sha256": "ae0e4aa41db90980acadc0d88a675d0801bd6dadcb6043cbf4515646403a8f14"
+      "sha256": "1e134d9cd2d600140242b8e1e9812b8dc3eb76bf28719fc9db50abec99a0c4f3"
     },
     {
       "size": 524288,
-      "sha256": "4fd1a95bd02c8b9b9b2ba8e43b21aaa868bf2ff185095d35702f8dc24984070a"
+      "sha256": "bf22ccf59dc765f511223e801588488809e303087899c02fd5b63cf3d6c96ba4"
     },
     {
-      "size": 116940,
-      "sha256": "c56f9eb9a44c227c0f45b70a338c534bd8fa034e887c6d9b0918e29088ebf22f"
+      "size": 175644,
+      "sha256": "912e0033b6819e9a268d902214244809207a2cfe7bb863f02ff273fef6f0f3ae"
     }
   ]
 }
