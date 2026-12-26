@@ -1,51 +1,51 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.4.1",
-  "size": 4682904,
-  "sha256": "f0530e499f41794842c31d5d8899792650a6c1f8b5b6da92c0eaede2547a8ed2",
+  "version": "2.5.0",
+  "size": 4675944,
+  "sha256": "7098832f362ab298f2dd08e782c4629aec0185619409334fae40c4e784d967f4",
   "notes": [
-    "Added attached Freelook camera, off by default",
-    "Custom hold/toggle, keybind, automatic third person and sensitivity",
-    "Native camera collision, hold-release and focus-loss reset",
-    "Safe automatic upgrade from existing Away Core versions"
+    "Away Client is now THORN Client",
+    "New original thorn emblem and rebranded launcher and in-game menu",
+    "All 27 modules, profiles and settings retained",
+    "Optional new desktop installer updates Windows shortcut and app icon"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "360f9b6f05cb849e99b8fd788b36a1a40d499e3012b93d17795497d06452afb6"
+      "sha256": "7c303c50fcd6fae9147df4626361eaffb3ab161fc401ea4659adfc475aaba232"
     },
     {
       "size": 524288,
-      "sha256": "27704fe3ad51b898369f0979049e319d5d32b186a1958028e6c2cf6db62c587d"
+      "sha256": "3f374427141de11e8f70e6db79bf6f7c863abd23a966457e1b653751f066de7e"
     },
     {
       "size": 524288,
-      "sha256": "b6c3b5c12e4db5f8a2dafab15a964d3ff5792e668abf31339b261a31adcaa927"
+      "sha256": "1fc325b9bf0bf767653ec3cc57dcc2f6f458f2a994d20fcc763e90cb58205361"
     },
     {
       "size": 524288,
-      "sha256": "40b6f557116bb2b061bdbcf87356dbd9bbef23d3a23a0145dd43af3ce25226c5"
+      "sha256": "713409f67abdd3f513f06baa554102889f0a20e5592ff96bde29f35afef9e820"
     },
     {
       "size": 524288,
-      "sha256": "f01988eab70c76ee09a63a6eba471b42ddd8a41423cea6fb6fc9acdb47b513ab"
+      "sha256": "16e045ba2b0934639480f665561e6c9286b6a6e08df96415ac9801ea39e1b300"
     },
     {
       "size": 524288,
-      "sha256": "243d036bfdef3f821801866316623120a225679803fb269c52f7a753aa2d5e07"
+      "sha256": "6acfdcba9a7bd58d79bf471a3fdf4ae4cd9aa459da3a41c551f1fdee44e23020"
     },
     {
       "size": 524288,
-      "sha256": "98e5922a94fb2a6b9d731ef651ae0b81271f73b1b2faab67ced91a0e53e6beae"
+      "sha256": "0fbf97a274ecba3d9bfd502500887959d387a4635ef6c4b7ff0bbff1655c1531"
     },
     {
       "size": 524288,
-      "sha256": "bdbe90392b5e56e590c69ad1cee52ed165478b793f67f39832ab70d42426391d"
+      "sha256": "b3e4eafd926eda907f152743cbdfb52924bb4d41cf108901baf952807878f1d6"
     },
     {
-      "size": 488600,
-      "sha256": "d674a197ca72f9a628c781f22e1378eb1992a88f375483c1e6a5021bece43431"
+      "size": 481640,
+      "sha256": "897c5fe3ac4c98fbaf2c7a06414b7b65bb3ed92dee584397d60ed294c0ec9d44"
     }
   ]
 }
