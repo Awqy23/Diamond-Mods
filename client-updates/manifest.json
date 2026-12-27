@@ -1,55 +1,55 @@
 {
   "schema": 1,
   "format": "away-pck-v1",
-  "version": "2.7.0",
-  "size": 4894236,
-  "sha256": "23a1d4cbcdf5d50be61f8a75a5a20700010dda1011f8a781f2892b158c2fec32",
+  "version": "2.8.0",
+  "size": 4901948,
+  "sha256": "2d8e0f7c7429f720089726e6d2784758b7e89d2a630a9b00f3732cea510ed63a",
   "notes": [
-    "THORN Studio: draw custom crosshairs with color, opacity, mirror, undo and presets",
-    "Drag-and-drop HUD Studio with snapping and layout presets",
-    "40 opt-in modules and redesigned glass menus, cosmetics and launcher dashboard",
-    "Improved keybind and settings safety; existing profiles and cosmetics retained"
+    "Fullbright: real local lightmap brightness, toggle to restore normal lighting",
+    "20 new visual and HUD modules (61 total), all opt-in",
+    "New camera comfort and individual vanilla HUD visibility controls",
+    "Existing profiles, cosmetics, settings and worlds preserved"
   ],
   "chunks": [
     {
       "size": 524288,
-      "sha256": "607a3891f9460535d10fbd07d9a7ff41237f1593f432c3c7f33948649802b25f"
+      "sha256": "9e3af20132fd02081331e22efd8076c00750da1544426ac107a869fa3ff87730"
     },
     {
       "size": 524288,
-      "sha256": "df42678032f4ed165e1a05a77b07f858235f33690c637268c365d6e75c6d587d"
+      "sha256": "57c15885989f9164aa4f303b3c0c445ca500f51705ed428a70ca95d3a87526f3"
     },
     {
       "size": 524288,
-      "sha256": "b10fd6949b0bacdb89f9587a5b7fa536736de594a7cd466bde54fac92adce08b"
+      "sha256": "f06e783e12567f00daa3d641117188f195e3ec9dd1b3f3a4cde50dc6e69732c3"
     },
     {
       "size": 524288,
-      "sha256": "1f35ab30639a3fa428a551815ff6e648a4c1ead77663773d926ed1eab6a5a1cf"
+      "sha256": "d7c44e948967067ec0373209128cdad2563e8fc9efddd4491014de0e3e93b168"
     },
     {
       "size": 524288,
-      "sha256": "b06d2e07fe63dcc09033f2a1585d5cbd9d424897d74dfd14019d74f71b3000a1"
+      "sha256": "ae70d40c7c6a9f9e47c7307b73b348d6e1889f14b1e45de1f56d7d0867fc1e19"
     },
     {
       "size": 524288,
-      "sha256": "703bd70221216200ebc19953a35dc294e31b9042f0d40240cec00ea9fc21b295"
+      "sha256": "4d0ea2cc39e79f922f5472db0073261299540a41b686623cbcca2541f929c72f"
     },
     {
       "size": 524288,
-      "sha256": "47a4edecfeef73d49d902f20f87a069739bb0a2216dafdd79078b41b989ea5d8"
+      "sha256": "bb73d60328e6efbaca7edf30b79c5306f0cd48f2e0a1a366b9d07cd4bad80483"
     },
     {
       "size": 524288,
-      "sha256": "1e134d9cd2d600140242b8e1e9812b8dc3eb76bf28719fc9db50abec99a0c4f3"
+      "sha256": "14a1b268d175f8cd0fcd2592904a5289f4d1193abbf26ad53a8fe0e0c34c72de"
     },
     {
       "size": 524288,
-      "sha256": "bf22ccf59dc765f511223e801588488809e303087899c02fd5b63cf3d6c96ba4"
+      "sha256": "c9e38d7f845ebb08e501edd22ad0fe1b8153a5bf2d68ced1f6cb8f694689422c"
     },
     {
-      "size": 175644,
-      "sha256": "912e0033b6819e9a268d902214244809207a2cfe7bb863f02ff273fef6f0f3ae"
+      "size": 183356,
+      "sha256": "f6d51aa90744a6a7f9a637e79378928c3c3da6805c7683bbef3c824cbbcc4450"
     }
   ]
 }
