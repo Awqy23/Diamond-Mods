@@ -12,15 +12,38 @@
       "minecraft": "1.21.11",
       "loader": "Fabric",
       "java": "21",
-      "tags": ["Cosmetics", "3D models", "Animation", "Client-side"],
+      "tags": [
+        "Cosmetics",
+        "3D models",
+        "Animation",
+        "Client-side"
+      ],
       "cover": "assets/cosmetics-cover.webp",
       "gallery": [
-        {"src":"assets/cosmetics-wings.webp","caption":"In-game ivory wings and rose cape"},
-        {"src":"assets/cosmetics-shield.webp","caption":"Idle shield mounted at the player's side when a real shield is held"},
-        {"src":"assets/cosmetics-block.webp","caption":"Round rose shield in blocking pose"},
-        {"src":"assets/cosmetics-menu.webp","caption":"In-game cosmetic locker and live preview"}
+        {
+          "src": "assets/cosmetics-wings.webp",
+          "caption": "In-game ivory wings and rose cape"
+        },
+        {
+          "src": "assets/cosmetics-shield.webp",
+          "caption": "Idle shield mounted at the player's side when a real shield is held"
+        },
+        {
+          "src": "assets/cosmetics-block.webp",
+          "caption": "Round rose shield in blocking pose"
+        },
+        {
+          "src": "assets/cosmetics-menu.webp",
+          "caption": "In-game cosmetic locker and live preview"
+        }
       ],
-      "features": ["Animated three-dimensional wings with original wilted-rose details", "White rose shield with custom idle and blocking poses, shown only when equipped", "Rectangular moving rose cape", "F8 wardrobe with independent cosmetic toggles and live preview", "Client-side cosmetics; no gameplay advantages"],
+      "features": [
+        "Animated three-dimensional wings with original wilted-rose details",
+        "White rose shield with custom idle and blocking poses, shown only when equipped",
+        "Rectangular moving rose cape",
+        "F8 wardrobe with independent cosmetic toggles and live preview",
+        "Client-side cosmetics; no gameplay advantages"
+      ],
       "install": "Minecraft Java 1.21.11 · Fabric Loader 0.18.1 or later · Fabric API for 1.21.11 · Java 21. Put the downloaded JAR in your mods folder. Open the wardrobe with F8.",
       "download": "downloads/WhiteRoseCosmetics-2.1.1.jar",
       "size": 533215,
@@ -33,21 +56,40 @@
       "name": "White Rose Randomizer",
       "tier": "free",
       "description": "Turn a new survival world into a challenge. Pick fixed randomized block and mob drops, generated chest loot and randomized Overworld chunks.",
-      "version": "1.0.2",
+      "version": "2.0.0",
       "minecraft": "1.21.11",
       "loader": "Fabric",
       "java": "21",
-      "tags": ["Challenge", "Survival", "World generation", "Timer"],
+      "tags": [
+        "Challenge",
+        "Survival",
+        "World generation",
+        "Timer"
+      ],
       "cover": "assets/randomizer-cover.webp",
       "gallery": [
-        {"src":"assets/randomizer-menu.webp","caption":"In-game randomizer setup menu"},
-        {"src":"assets/randomizer-world.webp","caption":"Earlier in-game challenge preview (timer appearance since updated)"}
+        {
+          "src": "assets/randomizer-menu.webp",
+          "caption": "In-game randomizer setup menu"
+        },
+        {
+          "src": "assets/randomizer-world.webp",
+          "caption": "Earlier in-game challenge preview (timer appearance since updated)"
+        }
       ],
-      "features": ["Four independently selectable challenge rules", "Seeded, repeatable block and mob loot", "All regular items equally weighted, with an Eye of Ender progression fallback", "Optional generated structure chest randomization", "Optional randomized Overworld terrain; preserves spawn, structures, Nether and End progression", "Persistent clean challenge timer and settings saved to each new world", "Randomizer setup directly from the main menu"],
+      "features": [
+        "Four independently selectable challenge rules",
+        "Seeded, repeatable block and mob loot",
+        "All regular items equally weighted, with an Eye of Ender progression fallback",
+        "Optional generated structure chest randomization",
+        "Optional randomized Overworld terrain; preserves spawn, structures, Nether and End progression",
+        "Persistent clean challenge timer and settings saved to each new world",
+        "Randomizer setup directly from the main menu"
+      ],
       "install": "Minecraft Java 1.21.11 · Fabric Loader 0.18.1 or later · Fabric API for 1.21.11 · Java 21. Put the JAR in your mods folder, then choose Randomizer from the Minecraft main menu and create a new world.",
-      "download": "downloads/WhiteRoseRandomizer-1.0.2.jar",
-      "size": 52383,
-      "sha256": "c7ed7895eea29943e3e6f23a3a7fc4b8754b6748a7db18b107b02ef9d54b7a57"
+      "download": "downloads/WhiteRoseRandomizer-2.0.0.jar",
+      "size": 94212,
+      "sha256": "c7ab03dc3b1676ad3163e4f9ca8b384655115a6683a339eb1d78df3d454aaa47"
     }
   ]
 }
