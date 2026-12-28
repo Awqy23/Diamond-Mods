@@ -56,7 +56,7 @@
       "name": "White Rose Randomizer",
       "tier": "free",
       "description": "Turn a new survival world into a challenge. Pick fixed randomized block and mob drops, generated chest loot and randomized Overworld chunks.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "minecraft": "1.21.11",
       "loader": "Fabric",
       "java": "21",
@@ -87,9 +87,9 @@
         "Randomizer setup directly from the main menu"
       ],
       "install": "Minecraft Java 1.21.11 · Fabric Loader 0.18.1 or later · Fabric API for 1.21.11 · Java 21. Put the JAR in your mods folder, then choose Randomizer from the Minecraft main menu and create a new world.",
-      "download": "downloads/WhiteRoseRandomizer-2.0.0.jar",
-      "size": 94212,
-      "sha256": "c7ab03dc3b1676ad3163e4f9ca8b384655115a6683a339eb1d78df3d454aaa47"
+      "download": "downloads/WhiteRoseRandomizer-2.0.1.jar",
+      "size": 107382,
+      "sha256": "0635e60b8c8bc0534beb9226a35e36a76d6aa3fe1827f6ca8f90407246bb3004"
     }
   ]
 }
